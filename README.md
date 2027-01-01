@@ -1,46 +1,55 @@
-# Hi, I'm Alireza Vahedzadeh 👋
+# 👋 Hi, I'm Alireza Vahedzadeh
 
-### MSc Student in Nanochemistry | University of Tehran
+### 🔬 Nanochemistry | Materials Science | Scientific Computing
 
-I'm a nanochemistry graduate researcher interested in the synthesis, characterization, and design of functional nanomaterials.
+**MSc Student in Nanochemistry at the University of Tehran**
 
-My research focuses on semiconductor materials, photocatalysis, and heterojunction engineering, with an interest in combining experimental chemistry with computational methods.
+I'm interested in the synthesis, characterization, and engineering of functional nanomaterials, particularly semiconductor-based photocatalysts and heterojunction systems.
+
+My goal is to bridge experimental chemistry with computational methods and data-driven materials design.
 
 ---
 
-### 🔬 Research Interests
+## 🧪 Research Interests
 
 - Semiconductor Nanomaterials
-- Photocatalysis and Environmental Remediation
+- Photocatalysis & Environmental Remediation
 - Heterojunction Engineering
 - Semiconductor Doping
 - Photoelectrochemistry
-- Materials Design and Machine Learning
+- Machine Learning for Materials Science
 
-### 💻 Technical Skills
+## 💻 Technical Skills
 
-- **Programming:** Python, MATLAB
-- **Scientific Computing:** NumPy, Pandas, Matplotlib, Scikit-learn
-- **Characterization & Analysis:** XRD, UV-Vis DRS, FTIR, ImageJ
-- **Scientific Software:** Gaussian, Origin, ChemDraw
+**Programming & Data Analysis**
 
-### 🧪 Current Research
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
 
-- BiVO₄/WO₃-based semiconductor heterojunctions
-- Doping strategies for photocatalytic materials
+**Scientific Software**
+
+`ImageJ` `Gaussian` `ChemDraw` `Origin` `Excel`
+
+## 🔬 Current Research Projects
+
+- BiVO₄/WO₃ semiconductor heterojunctions
+- Doping strategies for enhanced photocatalytic activity
 - Photocatalytic degradation of organic pollutants
-- Scientific tools for nanomaterial synthesis calculations
+- Scientific software for nanomaterial synthesis calculations
 
-### 🌱 Currently Learning
+## 🌱 Currently Learning
 
 - Advanced Python for Scientific Computing
 - Machine Learning for Materials Science
 - Computational Materials Chemistry
 
-### 📫 Connect With Me
+## 📫 Connect With Me
 
-- LinkedIn: [Alireza Vahedzadeh](https://www.linkedin.com/in/alireza-vzadeh/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alireza-vzadeh/)
 
 ---
 
-*Research | Innovation | Scientific Computing | Open Science*
+⭐ *Interested in research collaboration, scientific computing, and materials innovation.*
