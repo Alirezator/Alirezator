@@ -53,3 +53,17 @@ My goal is to bridge experimental chemistry with computational methods and data-
 ---
 
 ⭐ *Interested in research collaboration, scientific computing, and materials innovation.*
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Alirezator&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alirezator&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Alirezator&theme=tokyonight&hide_border=true" />
+</p>
